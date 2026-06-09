@@ -1,0 +1,6 @@
+{
+  "name": "AAdvantage Web3 Portal",
+  "description": "An ultra-premium Bitcoin-maximalist American Airlines booking portal. Connect your web3 wallet, manage your tokenized air miles, monitor live BTC rates, and book flights with Bitcoin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
